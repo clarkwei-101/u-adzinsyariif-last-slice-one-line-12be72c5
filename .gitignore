@@ -1,0 +1,5 @@
+node_modules/
+output/
+kit/
+transcripts.tar.gz
+keypair.json
